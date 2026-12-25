@@ -1,6 +1,4 @@
-# hhhhhhhhhhhghghghhghg
-hghghghghgghg
-# A Quiet Room With a Long Chalkboard
+A Quiet Room With a Long Chalkboard
 
 ### 1. Actual Objective
 Imagine walking into a workshop after the lights have been dimmed, finding a single postcard pinned to the door that describes what happened inside. The goal here isn't to argue with the postcard or accuse whoever wrote it of leaving things out. It is simply to hand the next visitor a small lantern—so they can notice what a postcard leaves in shadow before deciding how astonishing the evening really was.
